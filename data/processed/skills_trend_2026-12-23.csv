@@ -1,0 +1,28 @@
+skill,count,date
+ai,19,2026-12-23
+aws,7,2026-12-23
+kubernetes,5,2026-12-23
+java,4,2026-12-23
+python,4,2026-12-23
+git,3,2026-12-23
+react,3,2026-12-23
+ci/cd,3,2026-12-23
+sql,3,2026-12-23
+linux,2,2026-12-23
+javascript,2,2026-12-23
+agile,2,2026-12-23
+angular,2,2026-12-23
+machine learning,2,2026-12-23
+azure,2,2026-12-23
+node.js,1,2026-12-23
+vue,1,2026-12-23
+mongodb,1,2026-12-23
+terraform,1,2026-12-23
+spring boot,1,2026-12-23
+typescript,1,2026-12-23
+pytorch,1,2026-12-23
+tensorflow,1,2026-12-23
+gcp,1,2026-12-23
+jenkins,1,2026-12-23
+docker,1,2026-12-23
+mysql,1,2026-12-23
